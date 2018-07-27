@@ -9,6 +9,8 @@ Windows
 
 The Windows application can be downloaded here: https://cdn.wacom.com/i/m/win/WacomInkspaceApp_2.5.0.exe
 
+Stored in `C:\Users\gbraad\AppData\Local\WacomInkspaceApp`. Electron app. Modify `resources/app/main.js` L19, to `global.debug = true;` to enable DevTools.
+
 
 MacOS
 =====
