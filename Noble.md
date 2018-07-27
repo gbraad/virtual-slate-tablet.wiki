@@ -76,3 +76,5 @@ ffee0001bbaa99887766554433221100
     properties  read
     value       0100 | ' '
 ```
+
+LiveMode is available as the following characteristics: 000015241212efde1523785feabcd123, 000015251212efde1523785feabcd123 (notify and indicate REAL_TIME state). Nothing in the hardware prevents this from working on a PC.
